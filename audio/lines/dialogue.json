@@ -1,0 +1,67 @@
+{
+ "title": "Without the boat",
+ "duration": 19.0,
+ "fps": 24,
+ "lines": [
+  {
+   "clip": "1_wren",
+   "speaker": "wren",
+   "start": 0.8,
+   "text": "You're late. The tide turned an hour ago."
+  },
+  {
+   "clip": "2_maro",
+   "speaker": "maro",
+   "start": 4.35,
+   "text": "The harbor watch doubled their patrols. Someone talked."
+  },
+  {
+   "clip": "3_wren",
+   "speaker": "wren",
+   "start": 8.7,
+   "text": "Then we move tonight. Without the boat."
+  },
+  {
+   "clip": "4_maro",
+   "speaker": "maro",
+   "start": 12.1,
+   "text": "Without the boat... we don't come back."
+  },
+  {
+   "clip": "5_wren",
+   "speaker": "wren",
+   "start": 16.2,
+   "text": "Then we don't come back."
+  }
+ ],
+ "cuts": [
+  [
+   0.0,
+   "wide"
+  ],
+  [
+   2.2,
+   "wren"
+  ],
+  [
+   4.2,
+   "maro"
+  ],
+  [
+   8.55,
+   "wren"
+  ],
+  [
+   11.95,
+   "maro"
+  ],
+  [
+   15.95,
+   "wren"
+  ]
+ ],
+ "voices": {
+  "wren": "ElevenLabs 'Jade - Edgy and Nonchalant' (eleven_v4)",
+  "maro": "ElevenLabs 'Jephthah - Deep' (eleven_v4)"
+ }
+}

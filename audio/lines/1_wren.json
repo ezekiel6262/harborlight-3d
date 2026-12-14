@@ -1,0 +1,83 @@
+{
+ "metadata": {
+  "soundFile": "1_wren.wav",
+  "duration": 3.2
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.22,
+   "value": "X"
+  },
+  {
+   "start": 0.22,
+   "end": 0.33,
+   "value": "F"
+  },
+  {
+   "start": 0.33,
+   "end": 0.38,
+   "value": "E"
+  },
+  {
+   "start": 0.38,
+   "end": 0.59,
+   "value": "H"
+  },
+  {
+   "start": 0.59,
+   "end": 1.15,
+   "value": "B"
+  },
+  {
+   "start": 1.15,
+   "end": 1.37,
+   "value": "X"
+  },
+  {
+   "start": 1.37,
+   "end": 1.44,
+   "value": "B"
+  },
+  {
+   "start": 1.44,
+   "end": 1.71,
+   "value": "C"
+  },
+  {
+   "start": 1.71,
+   "end": 1.85,
+   "value": "B"
+  },
+  {
+   "start": 1.85,
+   "end": 2.06,
+   "value": "E"
+  },
+  {
+   "start": 2.06,
+   "end": 2.3,
+   "value": "B"
+  },
+  {
+   "start": 2.3,
+   "end": 2.39,
+   "value": "C"
+  },
+  {
+   "start": 2.39,
+   "end": 2.95,
+   "value": "E"
+  },
+  {
+   "start": 2.95,
+   "end": 3.09,
+   "value": "F"
+  },
+  {
+   "start": 3.09,
+   "end": 3.2,
+   "value": "X"
+  }
+ ]
+}

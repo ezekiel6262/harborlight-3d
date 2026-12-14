@@ -1,0 +1,9 @@
+# downloaded by setup/setup.py
+assets/
+setup/downloads/
+tools/rhubarb/
+# generated
+build/
+renders/
+__pycache__/
+*.blend1
